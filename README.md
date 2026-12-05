@@ -1,6 +1,6 @@
-# BrainTrade AI --- Project Plan
+# Stock Market Data Analytics and Intelligence Platform with IBM bob
 
-> **Project title:** IBM BrainTrade AI: An AI-Assisted Stock Market Data
+> **Project title:**Stock Market Data Analytics and Intelligence Platform with IBM bob- brain-trade-ai
 > Analytics and Intelligence Platform\
 > **Development approach:** Extend the existing BrainTrade AI
 > application with IBM Bob assistance.\
